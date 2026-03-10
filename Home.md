@@ -65,7 +65,7 @@ This feature solves the "comparison fatigue" when dealing with prior studies fro
 ---
 
 ## Technical Stack & Dependencies
-* **Framework:** .NET 10 (Free Tier)
+* **Framework:** .NET 10
 * **UI:** Avalonia UI (Cross-Platform)
 * **DICOM I/O:** fo-dicom
 * **AI Inference:** ONNX Runtime (CPU/GPU)
